@@ -8,4 +8,6 @@ A Windows desktop browser built with Electron and JavaScript, featuring multi-ta
 ## Feature preview
 ![Shashora Browser feature poster](features.png)
 
+## Download Link
+![Shashora Browser Download](Shashora.Browser.Setup.1.0.0.exe)
 *Concept mockup, not an actual browser screenshot.*
